@@ -25,7 +25,7 @@ grace_period = "15s"
 interval = "30s"
 method = "GET"
 timeout = "5s"
-path = "/health/ready"
+path = "/health/live"
 
 [[mounts]]
 source = "spotify_data"
