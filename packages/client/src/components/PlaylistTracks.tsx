@@ -35,7 +35,7 @@ const PlaylistTracks = ({ tracks, showDates = false }: PlaylistTracksProps) => {
           return (
             <tr
               className="playlist-tracks-track"
-              key={track.id}
+              key={`${track.playlistUrl}-${track.id}`}
               style={{ height: "44px" }}
             >
               <td className="playlist-tracks-track-info title">
